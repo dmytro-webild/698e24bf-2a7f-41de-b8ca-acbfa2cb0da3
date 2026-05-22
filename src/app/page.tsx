@@ -57,15 +57,15 @@ export default function LandingPage() {
       description="Comprehensive dental care from routine cleanings to advanced cosmetic treatments. Experienced team, modern technology, patient-centered approach."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-white-office-successful-doctor_8353-9587.jpg",          imageAlt: "Dental chair"},
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-white-office-successful-doctor_8353-9587.jpg?_wi=1",          imageAlt: "Dental chair"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-woman-teeth-with-diagnostic-microscope_651396-2214.jpg",          imageAlt: "Tools"},
+          imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-woman-teeth-with-diagnostic-microscope_651396-2214.jpg?_wi=1",          imageAlt: "Tools"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-patient-redviolet-dress-laying-dental-chair-while-female-dentist-treating-her-teeth-with-special-instruments_627829-9758.jpg",          imageAlt: "Dentist"},
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-patient-redviolet-dress-laying-dental-chair-while-female-dentist-treating-her-teeth-with-special-instruments_627829-9758.jpg?_wi=1",          imageAlt: "Dentist"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/dental-cabinet-with-various-medical-equipment_140725-7679.jpg",          imageAlt: "Smile"},
+          imageSrc: "http://img.b2bpic.net/free-photo/dental-cabinet-with-various-medical-equipment_140725-7679.jpg?_wi=1",          imageAlt: "Smile"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-young-female-dentist-standing-by-teenage-girl-clinic_662251-2519.jpg",          imageAlt: "Kids"},
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-young-female-dentist-standing-by-teenage-girl-clinic_662251-2519.jpg?_wi=1",          imageAlt: "Kids"},
         {
           imageSrc: "http://img.b2bpic.net/free-photo/she-s-looking-forward-day-spa_637285-9501.jpg",          imageAlt: "Clinic"},
       ]}
@@ -251,15 +251,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          name: "Sarah J.",          date: "Oct 2023",          title: "Wonderful Service",          quote: "iSmile made my dentist experience painless and comfortable.",          tag: "Cleaning",          avatarSrc: "http://img.b2bpic.net/free-photo/thank-you-your-visit-my-office_329181-2204.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-white-office-successful-doctor_8353-9587.jpg",          imageAlt: "happy adult patient sitting at clinic"},
+          id: "1",          name: "Sarah J.",          date: "Oct 2023",          title: "Wonderful Service",          quote: "iSmile made my dentist experience painless and comfortable.",          tag: "Cleaning",          avatarSrc: "http://img.b2bpic.net/free-photo/thank-you-your-visit-my-office_329181-2204.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-stylish-white-office-successful-doctor_8353-9587.jpg?_wi=2",          imageAlt: "happy adult patient sitting at clinic"},
         {
-          id: "2",          name: "Michael C.",          date: "Sept 2023",          title: "Great Staff",          quote: "The entire team is so welcoming and highly professional.",          tag: "Checkup",          avatarSrc: "http://img.b2bpic.net/free-photo/happy-healthcare-worker-communicating-with-senior-man-pointing-him-while-being-home-visit_637285-1380.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-woman-teeth-with-diagnostic-microscope_651396-2214.jpg",          imageAlt: "happy adult patient sitting at clinic"},
+          id: "2",          name: "Michael C.",          date: "Sept 2023",          title: "Great Staff",          quote: "The entire team is so welcoming and highly professional.",          tag: "Checkup",          avatarSrc: "http://img.b2bpic.net/free-photo/happy-healthcare-worker-communicating-with-senior-man-pointing-him-while-being-home-visit_637285-1380.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/dentist-examining-woman-teeth-with-diagnostic-microscope_651396-2214.jpg?_wi=2",          imageAlt: "happy adult patient sitting at clinic"},
         {
-          id: "3",          name: "Emily R.",          date: "Aug 2023",          title: "Amazing Results",          quote: "I am so happy with my new smile after the whitening.",          tag: "Cosmetic",          avatarSrc: "http://img.b2bpic.net/free-photo/nurse-preparing-consult_23-2149309928.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/attractive-patient-redviolet-dress-laying-dental-chair-while-female-dentist-treating-her-teeth-with-special-instruments_627829-9758.jpg",          imageAlt: "happy adult patient sitting at clinic"},
+          id: "3",          name: "Emily R.",          date: "Aug 2023",          title: "Amazing Results",          quote: "I am so happy with my new smile after the whitening.",          tag: "Cosmetic",          avatarSrc: "http://img.b2bpic.net/free-photo/nurse-preparing-consult_23-2149309928.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/attractive-patient-redviolet-dress-laying-dental-chair-while-female-dentist-treating-her-teeth-with-special-instruments_627829-9758.jpg?_wi=2",          imageAlt: "happy adult patient sitting at clinic"},
         {
-          id: "4",          name: "David K.",          date: "July 2023",          title: "Highly Recommend",          quote: "Everything was efficient, clean, and extremely professional.",          tag: "Exam",          avatarSrc: "http://img.b2bpic.net/free-photo/senior-woman-having-dental-treatment-dentist-s-office-woman-is-being-treated-teeth_1157-42149.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/dental-cabinet-with-various-medical-equipment_140725-7679.jpg",          imageAlt: "happy adult patient sitting at clinic"},
+          id: "4",          name: "David K.",          date: "July 2023",          title: "Highly Recommend",          quote: "Everything was efficient, clean, and extremely professional.",          tag: "Exam",          avatarSrc: "http://img.b2bpic.net/free-photo/senior-woman-having-dental-treatment-dentist-s-office-woman-is-being-treated-teeth_1157-42149.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/dental-cabinet-with-various-medical-equipment_140725-7679.jpg?_wi=2",          imageAlt: "happy adult patient sitting at clinic"},
         {
-          id: "5",          name: "Jessica L.",          date: "June 2023",          title: "Gentle Care",          quote: "They are perfect for kids too, my children love it here.",          tag: "Pediatric",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-taking-face-mask-off_23-2148665443.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-young-female-dentist-standing-by-teenage-girl-clinic_662251-2519.jpg",          imageAlt: "happy adult patient sitting at clinic"},
+          id: "5",          name: "Jessica L.",          date: "June 2023",          title: "Gentle Care",          quote: "They are perfect for kids too, my children love it here.",          tag: "Pediatric",          avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-taking-face-mask-off_23-2148665443.jpg",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiling-young-female-dentist-standing-by-teenage-girl-clinic_662251-2519.jpg?_wi=2",          imageAlt: "happy adult patient sitting at clinic"},
       ]}
       title="Patient Experiences"
       description="Hear what our local community says about iSmile Dental Clinic."
